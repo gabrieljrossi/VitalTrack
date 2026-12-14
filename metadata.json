@@ -1,0 +1,8 @@
+{
+  "name": "VitalTrack",
+  "description": "Aplicativo mobile-first para controle de saúde, fitness, rotina alimentar e lista de compras automática.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
